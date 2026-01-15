@@ -259,3 +259,12 @@ With `LOCAL_PRODUCT_RULES=true` (set in `.env`), `getDefinitionsProductType`, `s
 ## Products and Shipments screens
 
 The **Products** and **Shipments** tabs (`public/mie.js`, `public/mie.css`) are forms and lists over the same SP-API endpoints, for the US marketplace and seller `YOUR_SELLER_ID`.
+
+## Local bug-hunting workflow
+
+Run the automated test suite and type check before investigating a behavior change:
+
+```bash
+npm run test:run
+npm run type-check
+```
