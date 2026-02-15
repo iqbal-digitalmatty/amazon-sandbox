@@ -268,3 +268,9 @@ Run the automated test suite and type check before investigating a behavior chan
 npm run test:run
 npm run type-check
 ```
+
+### Start and inspect the server
+
+Start the sandbox with `npm run dev`; it listens on `http://localhost:9001` by default.
+Use `GET /data` to inspect records currently held by the local database while reproducing
+an issue.
