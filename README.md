@@ -274,3 +274,9 @@ npm run type-check
 Start the sandbox with `npm run dev`; it listens on `http://localhost:9001` by default.
 Use `GET /data` to inspect records currently held by the local database while reproducing
 an issue.
+
+### Reproduce with scenario data
+
+Use `GET /scenarios` to find a guided scenario, then seed its fixtures with
+`POST /scenarios/:scenarioId/seed`. `DELETE /data` clears the in-memory database
+when you need a clean reproduction.
