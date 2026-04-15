@@ -280,3 +280,9 @@ an issue.
 Use `GET /scenarios` to find a guided scenario, then seed its fixtures with
 `POST /scenarios/:scenarioId/seed`. `DELETE /data` clears the in-memory database
 when you need a clean reproduction.
+
+### Separate local API failures from AI failures
+
+SP-API sandbox handlers run locally. AWS Bedrock credentials are only needed when
+testing the AI Data Generator through `POST /chat`; a failure in that endpoint can
+therefore be investigated separately from local SP-API handler behavior.
