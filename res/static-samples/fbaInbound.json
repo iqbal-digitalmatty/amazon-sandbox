@@ -1,0 +1,160 @@
+{
+  "getItemEligibilityPreview": {
+    "method": "GET",
+    "path": "/fba/inbound/v1/eligibility/itemPreview",
+    "responses": {
+      "200": [
+        {
+          "request": {
+            "parameters": {
+              "asin": {
+                "value": "TEST_CASE_200"
+              }
+            }
+          },
+          "response": {
+            "payload": {
+              "asin": "TEST_CASE_200",
+              "marketplaceId": "TEST_CASE_200",
+              "program": "INBOUND",
+              "isEligibleForProgram": true
+            }
+          }
+        }
+      ],
+      "400": [
+        {
+          "request": {
+            "parameters": {
+              "asin": {
+                "value": "TEST_CASE_400"
+              }
+            }
+          },
+          "response": {
+            "errors": [
+              {
+                "code": "InvalidInput",
+                "message": "Invalid input."
+              }
+            ]
+          }
+        }
+      ],
+      "401": [
+        {
+          "request": {
+            "parameters": {
+              "asin": {
+                "value": "TEST_CASE_401"
+              }
+            }
+          },
+          "response": {
+            "errors": [
+              {
+                "code": "Unauthorized",
+                "message": "Access to requested resource is denied."
+              }
+            ]
+          }
+        }
+      ],
+      "403": [
+        {
+          "request": {
+            "parameters": {
+              "asin": {
+                "value": "TEST_CASE_403"
+              }
+            }
+          },
+          "response": {
+            "errors": [
+              {
+                "code": "Unauthorized",
+                "message": "Access to requested resource is denied."
+              }
+            ]
+          }
+        }
+      ],
+      "404": [
+        {
+          "request": {
+            "parameters": {
+              "asin": {
+                "value": "TEST_CASE_404"
+              }
+            }
+          },
+          "response": {
+            "errors": [
+              {
+                "code": "NotFound",
+                "message": "The requested resource doesn't exist."
+              }
+            ]
+          }
+        }
+      ],
+      "429": [
+        {
+          "request": {
+            "parameters": {
+              "asin": {
+                "value": "TEST_CASE_429"
+              }
+            }
+          },
+          "response": {
+            "errors": [
+              {
+                "code": "QuotaExceeded",
+                "message": "You exceeded your quota for the requested resource."
+              }
+            ]
+          }
+        }
+      ],
+      "500": [
+        {
+          "request": {
+            "parameters": {
+              "asin": {
+                "value": "TEST_CASE_500"
+              }
+            }
+          },
+          "response": {
+            "errors": [
+              {
+                "code": "InternalFailure",
+                "message": "We encountered an internal error. Please try again."
+              }
+            ]
+          }
+        }
+      ],
+      "503": [
+        {
+          "request": {
+            "parameters": {
+              "asin": {
+                "value": "TEST_CASE_503"
+              }
+            }
+          },
+          "response": {
+            "errors": [
+              {
+                "code": "ServiceUnavailable",
+                "message": "Service is temporarily unavailable. Please try again."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

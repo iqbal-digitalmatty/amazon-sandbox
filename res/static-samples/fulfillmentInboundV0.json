@@ -1,0 +1,188 @@
+{
+  "getShipments": {
+    "method": "GET",
+    "path": "/fba/inbound/v0/shipments",
+    "responses": {
+      "200": [
+        {
+          "request": {
+            "parameters": {
+              "MarketplaceId": {
+                "value": "ATVPDKIKX0DER"
+              },
+              "QueryType": {
+                "value": "SHIPMENT"
+              }
+            }
+          },
+          "response": {
+            "payload": {
+              "ShipmentData": [
+                {
+                  "ShipmentId": "FBA15DJ9S3J5",
+                  "ShipmentName": "FBA (2/11/20, 11:18 AM) - 1",
+                  "ShipFromAddress": {
+                    "Name": "vungu+naperfectUS",
+                    "AddressLine1": "501 Fairview Ave N",
+                    "City": "Seattle",
+                    "StateOrProvinceCode": "WA",
+                    "CountryCode": "US",
+                    "PostalCode": "98109"
+                  },
+                  "DestinationFulfillmentCenterId": "MKC6",
+                  "ShipmentStatus": "SHIPPED",
+                  "LabelPrepType": "SELLER_LABEL",
+                  "BoxContentsSource": "INTERACTIVE"
+                }
+              ],
+              "NextToken": "AAAAAAAAAADwtRhfSFJXzbRgKc+wYysmXwEAAAAAAACLuoztkDYG/ClQt9ELs4kYW6MrmpJdFf1QQYk6hSIZSsy5ipek26YvTwmkD9i4cbQny1EWwuuU88wghPxa7770q5R+YYCuP4pYWVy3AVAzWzAib6BRlDr4B0msx6sOKcYCy6ms4J021964JOS9nZhRBGfJ86d96S91rhJPli55+r7Jp+VHPly2FCJ2mAuC53sGTsNP108IUuPdbZqq2myWZ5U+EggLjhRBvXhHFFxRclETG7XfyX46A9nCKKhJYEjDFmMPQoQPtqSuxtMAUMDLPs4MttashstL96Oiu79VYhjV84L13mdMNZS6g21HKgU5E6CDivHvsgS5kC7joXHrXGjwpXMeLcfJqwg+DocBFiU2NELMEbfksrIGXVVjFqiLxHtTiDBsuDxDLbYeVepW0E9oA/ppbZJK4c0nDbgT3WSxxfsgpmAZ42O6iVMhW/KVlJZFDjKsmmHATcq5S5c="
+            }
+          }
+        }
+      ],
+      "400": [
+        {
+          "request": {
+            "parameters": {
+              "MarketplaceId": {
+                "value": "BADATVPDKIKX0DER"
+              },
+              "QueryType": {
+                "value": "BADSHIPMENT"
+              }
+            }
+          },
+          "response": {
+            "errors": [
+              {
+                "code": "Invalid Input",
+                "message": "Data is invalid. Please check."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "getShipmentItemsByShipmentId": {
+    "method": "GET",
+    "path": "/fba/inbound/v0/shipments/{shipmentId}/items",
+    "responses": {
+      "200": [
+        {
+          "request": {
+            "parameters": {
+              "MarketplaceId": {
+                "value": "ATVPDKIKX0DER"
+              },
+              "shipmentId": {
+                "value": "FBA15DJ9SVVD"
+              }
+            }
+          },
+          "response": {
+            "payload": {
+              "ItemData": [
+                {
+                  "ShipmentId": "FBA15DF2763D",
+                  "SellerSKU": "CR-47K6-H6QN",
+                  "FulfillmentNetworkSKU": "X0014BIZ8T",
+                  "QuantityShipped": 4,
+                  "QuantityReceived": 0,
+                  "QuantityInCase": 0,
+                  "ReleaseDate": "2013-05-29",
+                  "PrepDetailsList": [
+                    {
+                      "PrepInstruction": "Labeling",
+                      "PrepOwner": "SELLER"
+                    },
+                    {
+                      "PrepInstruction": "Polybagging",
+                      "PrepOwner": "SELLER"
+                    }
+                  ]
+                }
+              ],
+              "NextToken": "AAAAAAAAAABtqoY6CcWi1L8mJB7Nnt2gaQEAAAAAAAD6ehPTas9PliWJK6+QPwRpOgJJTgQphGOQ+9o1k7PBrBe5GrNyGDQYBmz2D4yDT4FVSHVhpbKi8Mgrw3tfRTLrkcMQOn5CvEySS5ePVzv8WhjCDxM9FGwBzoeDWLKx9OEy29XlAFkeBdwaxOAxEMF97uQkxGhUQS5sGeXdSAXNXMgCoOXMgw+JlsgzIq3Byt/yObIt8z9T0GPk440bqiQZl3ceVEiLX2g2LAa5qNwJBtCgYtizJsYSu/tX9zbR0Fe13bSqTOUEAXykYvQSTYCbuEPC3UFukVLobuP0lW+WZzZxcbWRxEzBTHnlgorzdsCc4cBnWVhTdp5nxTPeiYGbda9KilRFXtVl1vgXCHq5npDNV9yULsgjAqFPDBaz8YMlKoJgCe2E1GmbHzenJW21IHcIo3gtmujx+ib3Y9j23SwCfEbsUR9OrFNvGxiZ0VS7qYzm+fvElsU9jBx1PFrOigHnGD71Yq+y"
+            }
+          }
+        }
+      ],
+      "400": [
+        {
+          "request": {
+            "parameters": {
+              "MarketplaceId": {
+                "value": "BADATVPDKIKX0DER"
+              },
+              "shipmentId": {
+                "value": "BADFBA15DJ9SVVD"
+              }
+            }
+          },
+          "response": {
+            "errors": [
+              {
+                "code": "Invalid Input",
+                "message": "Data is invalid. Please check."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "getLabels": {
+    "method": "GET",
+    "path": "/fba/inbound/v0/shipments/{shipmentId}/labels",
+    "responses": {
+      "200": [
+        {
+          "request": {
+            "parameters": {
+              "shipmentId": {
+                "value": "348975493"
+              },
+              "PageType": {
+                "value": "PackageLabel_Letter_2"
+              },
+              "LabelType": {
+                "value": "BARCODE_2D"
+              }
+            }
+          },
+          "response": {
+            "payload": {
+              "DownloadURL": "http://www.labels.url.com"
+            }
+          }
+        }
+      ],
+      "400": [
+        {
+          "request": {
+            "parameters": {
+              "shipmentId": {
+                "value": "BADVALUE"
+              },
+              "PageType": {
+                "value": "PackageLabel_Letter_2"
+              },
+              "LabelType": {
+                "value": "BARCODE_2D"
+              }
+            }
+          },
+          "response": {
+            "errors": [
+              {
+                "code": "Invalid Input",
+                "message": "Data is invalid. Please check."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

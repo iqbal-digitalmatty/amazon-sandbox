@@ -1,0 +1,798 @@
+{
+  "id": "mie-product-shipment-apis",
+  "title": "MIE Creations: Product and Shipment APIs",
+  "regions": [
+    "NA"
+  ],
+  "tagline": "Every call in MIE_Amazon_Product_and_Shipment_APIs.pdf, in order.",
+  "description": "Seed the data, then run the steps from top to bottom. IDs returned by a step are filled into later steps while the page stays open. All values are test data.",
+  "seed": [
+    {
+      "api": "catalog",
+      "id": "B0MIEDEMO1",
+      "entity": {
+        "asin": "B0MIEDEMO1",
+        "summaries": [
+          {
+            "marketplaceId": "{{MARKETPLACE_ID}}",
+            "itemName": "Acacia Dough Bowl",
+            "brand": "MIE Creations (demo)"
+          }
+        ]
+      }
+    },
+    {
+      "api": "listings",
+      "id": "YOUR_SELLER_ID|DEMO-ACACIA-BOWL",
+      "entity": {
+        "sku": "DEMO-ACACIA-BOWL",
+        "sellerId": "YOUR_SELLER_ID",
+        "asin": "B0MIEDEMO1",
+        "productType": "PRODUCT",
+        "marketplaceId": "{{MARKETPLACE_ID}}",
+        "issues": [],
+        "attributes": {
+          "item_name": [
+            {
+              "value": "Acacia Dough Bowl",
+              "marketplace_id": "{{MARKETPLACE_ID}}"
+            }
+          ],
+          "purchasable_offer": [
+            {
+              "marketplace_id": "{{MARKETPLACE_ID}}",
+              "currency": "{{CURRENCY}}",
+              "our_price": [
+                {
+                  "schedule": [
+                    {
+                      "value_with_tax": 34.99
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fulfillment_availability": [
+            {
+              "fulfillment_channel_code": "AMAZON_NA",
+              "quantity": 0
+            }
+          ]
+        },
+        "createdDate": "2026-11-19T06:00:00Z",
+        "lastUpdatedDate": "2026-11-19T06:00:00Z"
+      }
+    },
+    {
+      "api": "inventory",
+      "id": "DEMO-ACACIA-BOWL",
+      "entity": {
+        "sellerSku": "DEMO-ACACIA-BOWL",
+        "fnSku": "X0MIEDEMO1",
+        "asin": "B0MIEDEMO1",
+        "productName": "Acacia Dough Bowl",
+        "condition": "NewItem",
+        "totalQuantity": 0,
+        "lastUpdatedTime": "2026-11-19T06:00:00Z",
+        "fulfillableQuantity": 0,
+        "inboundWorkingQuantity": 0,
+        "inboundShippedQuantity": 0,
+        "inboundReceivingQuantity": 0
+      }
+    },
+    {
+      "api": "catalog",
+      "id": "B0MIEDEMO2",
+      "entity": {
+        "asin": "B0MIEDEMO2",
+        "summaries": [
+          {
+            "marketplaceId": "{{MARKETPLACE_ID}}",
+            "itemName": "Wooden Trivet Groove Lining",
+            "brand": "MIE Creations (demo)"
+          }
+        ]
+      }
+    },
+    {
+      "api": "listings",
+      "id": "YOUR_SELLER_ID|DEMO-TRIVET",
+      "entity": {
+        "sku": "DEMO-TRIVET",
+        "sellerId": "YOUR_SELLER_ID",
+        "asin": "B0MIEDEMO2",
+        "productType": "PRODUCT",
+        "marketplaceId": "{{MARKETPLACE_ID}}",
+        "issues": [],
+        "attributes": {
+          "item_name": [
+            {
+              "value": "Wooden Trivet Groove Lining",
+              "marketplace_id": "{{MARKETPLACE_ID}}"
+            }
+          ],
+          "purchasable_offer": [
+            {
+              "marketplace_id": "{{MARKETPLACE_ID}}",
+              "currency": "{{CURRENCY}}",
+              "our_price": [
+                {
+                  "schedule": [
+                    {
+                      "value_with_tax": 18.99
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fulfillment_availability": [
+            {
+              "fulfillment_channel_code": "AMAZON_NA",
+              "quantity": 600
+            }
+          ]
+        },
+        "createdDate": "2026-11-19T06:00:00Z",
+        "lastUpdatedDate": "2026-11-19T06:00:00Z"
+      }
+    },
+    {
+      "api": "inventory",
+      "id": "DEMO-TRIVET",
+      "entity": {
+        "sellerSku": "DEMO-TRIVET",
+        "fnSku": "X0MIEDEMO2",
+        "asin": "B0MIEDEMO2",
+        "productName": "Wooden Trivet Groove Lining",
+        "condition": "NewItem",
+        "totalQuantity": 600,
+        "lastUpdatedTime": "2026-11-19T06:00:00Z",
+        "fulfillableQuantity": 600,
+        "inboundWorkingQuantity": 0,
+        "inboundShippedQuantity": 0,
+        "inboundReceivingQuantity": 0
+      }
+    },
+    {
+      "api": "catalog",
+      "id": "B0MIEDEMO3",
+      "entity": {
+        "asin": "B0MIEDEMO3",
+        "summaries": [
+          {
+            "marketplaceId": "{{MARKETPLACE_ID}}",
+            "itemName": "Pen Holder 2 Slot",
+            "brand": "MIE Creations (demo)"
+          }
+        ]
+      }
+    },
+    {
+      "api": "listings",
+      "id": "YOUR_SELLER_ID|DEMO-PEN-HOLDER",
+      "entity": {
+        "sku": "DEMO-PEN-HOLDER",
+        "sellerId": "YOUR_SELLER_ID",
+        "asin": "B0MIEDEMO3",
+        "productType": "PRODUCT",
+        "marketplaceId": "{{MARKETPLACE_ID}}",
+        "issues": [],
+        "attributes": {
+          "item_name": [
+            {
+              "value": "Pen Holder 2 Slot",
+              "marketplace_id": "{{MARKETPLACE_ID}}"
+            }
+          ],
+          "purchasable_offer": [
+            {
+              "marketplace_id": "{{MARKETPLACE_ID}}",
+              "currency": "{{CURRENCY}}",
+              "our_price": [
+                {
+                  "schedule": [
+                    {
+                      "value_with_tax": 14.99
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fulfillment_availability": [
+            {
+              "fulfillment_channel_code": "AMAZON_NA",
+              "quantity": 900
+            }
+          ]
+        },
+        "createdDate": "2026-11-19T06:00:00Z",
+        "lastUpdatedDate": "2026-11-19T06:00:00Z"
+      }
+    },
+    {
+      "api": "inventory",
+      "id": "DEMO-PEN-HOLDER",
+      "entity": {
+        "sellerSku": "DEMO-PEN-HOLDER",
+        "fnSku": "X0MIEDEMO3",
+        "asin": "B0MIEDEMO3",
+        "productName": "Pen Holder 2 Slot",
+        "condition": "NewItem",
+        "totalQuantity": 900,
+        "lastUpdatedTime": "2026-11-19T06:00:00Z",
+        "fulfillableQuantity": 900,
+        "inboundWorkingQuantity": 0,
+        "inboundShippedQuantity": 0,
+        "inboundReceivingQuantity": 0
+      }
+    },
+    {
+      "api": "orders",
+      "id": "111-9000001-0000001",
+      "entity": {
+        "orderId": "111-9000001-0000001",
+        "createdTime": "2026-11-17T10:00:00Z",
+        "lastUpdatedTime": "2026-11-17T10:00:00Z",
+        "salesChannel": {
+          "marketplaceId": "{{MARKETPLACE_ID}}",
+          "channelName": "AMAZON"
+        },
+        "fulfillment": {
+          "fulfillmentStatus": "SHIPPED",
+          "fulfilledBy": "AMAZON"
+        },
+        "orderItems": [
+          {
+            "orderItemId": "ITEM-0001",
+            "quantityOrdered": 2,
+            "product": {
+              "sellerSku": "DEMO-TRIVET",
+              "asin": "B0MIEDEMO2",
+              "title": "Wooden Trivet Groove Lining"
+            },
+            "fulfillment": {
+              "quantityFulfilled": 2,
+              "quantityUnfulfilled": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "api": "orders",
+      "id": "111-9000002-0000002",
+      "entity": {
+        "orderId": "111-9000002-0000002",
+        "createdTime": "2026-11-18T12:30:00Z",
+        "lastUpdatedTime": "2026-11-18T12:30:00Z",
+        "salesChannel": {
+          "marketplaceId": "{{MARKETPLACE_ID}}",
+          "channelName": "AMAZON"
+        },
+        "fulfillment": {
+          "fulfillmentStatus": "UNSHIPPED",
+          "fulfilledBy": "AMAZON"
+        },
+        "orderItems": [
+          {
+            "orderItemId": "ITEM-0002",
+            "quantityOrdered": 1,
+            "product": {
+              "sellerSku": "DEMO-PEN-HOLDER",
+              "asin": "B0MIEDEMO3",
+              "title": "Pen Holder 2 Slot"
+            },
+            "fulfillment": {
+              "quantityFulfilled": 0,
+              "quantityUnfulfilled": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "api": "productTypeDefinitions",
+      "id": "PRODUCT",
+      "entity": {
+        "productType": "PRODUCT",
+        "displayName": "Product"
+      }
+    }
+  ],
+  "tracks": [
+    {
+      "id": "products",
+      "title": "1. Products",
+      "description": "List, add, change and check products.",
+      "steps": [
+        {
+          "title": "List our products",
+          "method": "GET",
+          "path": "/listings/2021-08-01/items/YOUR_SELLER_ID?marketplaceIds={{MARKETPLACE_ID}}&includedData=summaries&pageSize=10",
+          "status": "runnable",
+          "note": "searchListingsItems."
+        },
+        {
+          "title": "Get one product",
+          "method": "GET",
+          "path": "/listings/2021-08-01/items/YOUR_SELLER_ID/DEMO-ACACIA-BOWL?marketplaceIds={{MARKETPLACE_ID}}&includedData=summaries,attributes,issues,offers,fulfillmentAvailability",
+          "status": "runnable",
+          "note": "getListingsItem."
+        },
+        {
+          "title": "Find the product type",
+          "method": "GET",
+          "path": "/definitions/2020-09-01/productTypes?marketplaceIds={{MARKETPLACE_ID}}&keywords=bowl",
+          "status": "runnable",
+          "note": "searchDefinitionsProductTypes."
+        },
+        {
+          "title": "Find required fields before adding a product",
+          "method": "GET",
+          "path": "/definitions/2020-09-01/productTypes/PRODUCT?marketplaceIds={{MARKETPLACE_ID}}&requirements=LISTING&locale=en_US",
+          "status": "runnable",
+          "note": "getDefinitionsProductType. Local stand-in rules."
+        },
+        {
+          "title": "Add a product",
+          "method": "PUT",
+          "path": "/listings/2021-08-01/items/YOUR_SELLER_ID/DEMO-NEW-BOWL?marketplaceIds={{MARKETPLACE_ID}}",
+          "status": "runnable",
+          "note": "putListingsItem. ACCEPTED means the submission was taken; read it back and check issues.",
+          "body": {
+            "productType": "PRODUCT",
+            "requirements": "LISTING",
+            "attributes": {
+              "item_name": [
+                {
+                  "value": "Acacia Serving Bowl",
+                  "marketplace_id": "{{MARKETPLACE_ID}}"
+                }
+              ],
+              "brand": [
+                {
+                  "value": "MIE Creations (demo)",
+                  "marketplace_id": "{{MARKETPLACE_ID}}"
+                }
+              ],
+              "purchasable_offer": [
+                {
+                  "marketplace_id": "{{MARKETPLACE_ID}}",
+                  "currency": "{{CURRENCY}}",
+                  "our_price": [
+                    {
+                      "schedule": [
+                        {
+                          "value_with_tax": 29.99
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "fulfillment_availability": [
+                {
+                  "fulfillment_channel_code": "AMAZON_NA"
+                }
+              ],
+              "product_description": [
+                {
+                  "value": "Acacia Serving Bowl, handmade in India.",
+                  "language_tag": "en_US",
+                  "marketplace_id": "{{MARKETPLACE_ID}}"
+                }
+              ],
+              "bullet_point": [
+                {
+                  "value": "Handmade",
+                  "language_tag": "en_US",
+                  "marketplace_id": "{{MARKETPLACE_ID}}"
+                }
+              ],
+              "manufacturer": [
+                {
+                  "value": "MIE Creations (demo)",
+                  "language_tag": "en_US",
+                  "marketplace_id": "{{MARKETPLACE_ID}}"
+                }
+              ],
+              "country_of_origin": [
+                {
+                  "value": "IN",
+                  "marketplace_id": "{{MARKETPLACE_ID}}"
+                }
+              ],
+              "condition_type": [
+                {
+                  "value": "new_new",
+                  "marketplace_id": "{{MARKETPLACE_ID}}"
+                }
+              ],
+              "item_package_dimensions": [
+                {
+                  "length": {
+                    "unit": "centimeters",
+                    "value": 30
+                  },
+                  "width": {
+                    "unit": "centimeters",
+                    "value": 20
+                  },
+                  "height": {
+                    "unit": "centimeters",
+                    "value": 12
+                  },
+                  "marketplace_id": "{{MARKETPLACE_ID}}"
+                }
+              ],
+              "item_package_weight": [
+                {
+                  "unit": "kilograms",
+                  "value": 1.2,
+                  "marketplace_id": "{{MARKETPLACE_ID}}"
+                }
+              ],
+              "supplier_declared_dg_hz_regulation": [
+                {
+                  "value": "not_applicable",
+                  "marketplace_id": "{{MARKETPLACE_ID}}"
+                }
+              ],
+              "supplier_declared_has_product_identifier_exemption": [
+                {
+                  "value": true,
+                  "marketplace_id": "{{MARKETPLACE_ID}}"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "title": "Read the new product back",
+          "method": "GET",
+          "path": "/listings/2021-08-01/items/YOUR_SELLER_ID/DEMO-NEW-BOWL?marketplaceIds={{MARKETPLACE_ID}}&includedData=summaries,attributes,issues",
+          "status": "runnable",
+          "note": "getListingsItem."
+        },
+        {
+          "title": "Change price or details",
+          "method": "PATCH",
+          "path": "/listings/2021-08-01/items/YOUR_SELLER_ID/DEMO-ACACIA-BOWL?marketplaceIds={{MARKETPLACE_ID}}",
+          "status": "runnable",
+          "note": "patchListingsItem. Check the SKU exists first: an unknown SKU is also accepted.",
+          "body": {
+            "productType": "PRODUCT",
+            "patches": [
+              {
+                "op": "replace",
+                "path": "/attributes/purchasable_offer",
+                "value": [
+                  {
+                    "marketplace_id": "{{MARKETPLACE_ID}}",
+                    "currency": "{{CURRENCY}}",
+                    "our_price": [
+                      {
+                        "schedule": [
+                          {
+                            "value_with_tax": 32.99
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "title": "Find an existing Amazon catalog item",
+          "method": "GET",
+          "path": "/catalog/2022-04-01/items?marketplaceIds={{MARKETPLACE_ID}}&keywords=Acacia&includedData=summaries",
+          "status": "runnable",
+          "note": "searchCatalogItems."
+        },
+        {
+          "title": "Stock Amazon holds",
+          "method": "GET",
+          "path": "/fba/inventory/v1/summaries?details=true&granularityType=Marketplace&granularityId={{MARKETPLACE_ID}}&marketplaceIds={{MARKETPLACE_ID}}&sellerSkus=DEMO-TRIVET",
+          "status": "runnable",
+          "note": "getInventorySummaries."
+        }
+      ]
+    },
+    {
+      "id": "launch-shipment",
+      "title": "2. Launch a shipment",
+      "description": "Run in order. Calls returning 202 finish immediately here; Amazon needs polling.",
+      "steps": [
+        {
+          "title": "1. Create the plan",
+          "method": "POST",
+          "path": "/inbound/fba/2024-03-20/inboundPlans",
+          "status": "runnable",
+          "note": "createInboundPlan. 140 Acacia bowls.",
+          "body": {
+            "name": "Acacia bowls - India warehouse",
+            "destinationMarketplaces": [
+              "{{MARKETPLACE_ID}}"
+            ],
+            "sourceAddress": {
+              "name": "MIE Warehouse",
+              "companyName": "MIE Creations",
+              "addressLine1": "1 Example Industrial Area",
+              "city": "Jodhpur",
+              "stateOrProvinceCode": "RJ",
+              "postalCode": "342001",
+              "countryCode": "IN",
+              "phoneNumber": "+910000000000"
+            },
+            "items": [
+              {
+                "msku": "DEMO-ACACIA-BOWL",
+                "labelOwner": "SELLER",
+                "prepOwner": "SELLER",
+                "quantity": 140
+              }
+            ]
+          }
+        },
+        {
+          "title": "Check the background operation",
+          "method": "GET",
+          "path": "/inbound/fba/2024-03-20/operations/{operationId}",
+          "status": "runnable",
+          "note": "getInboundOperationStatus. Use after every 202 response."
+        },
+        {
+          "title": "2a. Ask for packing options",
+          "method": "POST",
+          "path": "/inbound/fba/2024-03-20/inboundPlans/{inboundPlanId}/packingOptions",
+          "status": "runnable",
+          "note": "generatePackingOptions."
+        },
+        {
+          "title": "2b. Read the packing options",
+          "method": "GET",
+          "path": "/inbound/fba/2024-03-20/inboundPlans/{inboundPlanId}/packingOptions",
+          "status": "runnable",
+          "note": "listPackingOptions."
+        },
+        {
+          "title": "2c. Confirm the packing option",
+          "method": "POST",
+          "path": "/inbound/fba/2024-03-20/inboundPlans/{inboundPlanId}/packingOptions/{packingOptionId}/confirmation",
+          "status": "runnable",
+          "note": "confirmPackingOption."
+        },
+        {
+          "title": "2d. Describe the cartons: 7 cartons of 20",
+          "method": "POST",
+          "path": "/inbound/fba/2024-03-20/inboundPlans/{inboundPlanId}/packingInformation",
+          "status": "runnable",
+          "note": "setPackingInformation.",
+          "body": {
+            "packageGroupings": [
+              {
+                "packingGroupId": "{packingGroupId}",
+                "boxes": [
+                  {
+                    "contentInformationSource": "BOX_CONTENT_PROVIDED",
+                    "quantity": 7,
+                    "dimensions": {
+                      "length": 22,
+                      "width": 18,
+                      "height": 14,
+                      "unitOfMeasurement": "IN"
+                    },
+                    "weight": {
+                      "value": 38,
+                      "unit": "LB"
+                    },
+                    "items": [
+                      {
+                        "msku": "DEMO-ACACIA-BOWL",
+                        "labelOwner": "SELLER",
+                        "prepOwner": "SELLER",
+                        "quantity": 20
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "title": "3a. Ask where the goods can go",
+          "method": "POST",
+          "path": "/inbound/fba/2024-03-20/inboundPlans/{inboundPlanId}/placementOptions",
+          "status": "runnable",
+          "note": "generatePlacementOptions.",
+          "body": {}
+        },
+        {
+          "title": "3b. Read the placement options",
+          "method": "GET",
+          "path": "/inbound/fba/2024-03-20/inboundPlans/{inboundPlanId}/placementOptions",
+          "status": "runnable",
+          "note": "listPlacementOptions."
+        },
+        {
+          "title": "3c. Confirm placement (a person decides)",
+          "method": "POST",
+          "path": "/inbound/fba/2024-03-20/inboundPlans/{inboundPlanId}/placementOptions/{placementOptionId}/confirmation",
+          "status": "runnable",
+          "note": "confirmPlacementOption. Cannot be changed afterwards."
+        },
+        {
+          "title": "4a. Ask for transport options",
+          "method": "POST",
+          "path": "/inbound/fba/2024-03-20/inboundPlans/{inboundPlanId}/transportationOptions",
+          "status": "runnable",
+          "note": "generateTransportationOptions.",
+          "body": {
+            "placementOptionId": "{placementOptionId}",
+            "shipmentTransportationConfigurations": [
+              {
+                "shipmentId": "{shipmentId}",
+                "readyToShipWindow": {
+                  "start": "2026-12-05T00:00Z"
+                },
+                "contactInformation": {
+                  "name": "MIE Warehouse",
+                  "phoneNumber": "+910000000000",
+                  "email": "warehouse@example.com"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "title": "4b. Read the transport options",
+          "method": "GET",
+          "path": "/inbound/fba/2024-03-20/inboundPlans/{inboundPlanId}/transportationOptions?placementOptionId={placementOptionId}",
+          "status": "runnable",
+          "note": "listTransportationOptions."
+        },
+        {
+          "title": "4c. Ask for delivery windows",
+          "method": "POST",
+          "path": "/inbound/fba/2024-03-20/inboundPlans/{inboundPlanId}/shipments/{shipmentId}/deliveryWindowOptions",
+          "status": "runnable",
+          "note": "generateDeliveryWindowOptions."
+        },
+        {
+          "title": "4d. Read the delivery windows",
+          "method": "GET",
+          "path": "/inbound/fba/2024-03-20/inboundPlans/{inboundPlanId}/shipments/{shipmentId}/deliveryWindowOptions",
+          "status": "runnable",
+          "note": "listDeliveryWindowOptions."
+        },
+        {
+          "title": "4e. Confirm the delivery window",
+          "method": "POST",
+          "path": "/inbound/fba/2024-03-20/inboundPlans/{inboundPlanId}/shipments/{shipmentId}/deliveryWindowOptions/{deliveryWindowOptionId}/confirmation",
+          "status": "runnable",
+          "note": "confirmDeliveryWindowOptions."
+        },
+        {
+          "title": "4f. Confirm transport (a person decides)",
+          "method": "POST",
+          "path": "/inbound/fba/2024-03-20/inboundPlans/{inboundPlanId}/transportationOptions/confirmation",
+          "status": "runnable",
+          "note": "confirmTransportationOptions.",
+          "body": {
+            "transportationSelections": [
+              {
+                "shipmentId": "{shipmentId}",
+                "transportationOptionId": "{transportationOptionId}",
+                "contactInformation": {
+                  "name": "MIE Warehouse",
+                  "phoneNumber": "+910000000000",
+                  "email": "warehouse@example.com"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "title": "Get the FBA shipment number",
+          "method": "GET",
+          "path": "/inbound/fba/2024-03-20/inboundPlans/{inboundPlanId}/shipments/{shipmentId}",
+          "status": "runnable",
+          "note": "getShipment. Returns shipmentConfirmationId, needed for labels."
+        },
+        {
+          "title": "Get the carton box IDs",
+          "method": "GET",
+          "path": "/inbound/fba/2024-03-20/inboundPlans/{inboundPlanId}/shipments/{shipmentId}/boxes",
+          "status": "runnable",
+          "note": "listShipmentBoxes."
+        },
+        {
+          "title": "5. Print carton labels",
+          "method": "GET",
+          "path": "/fba/inbound/v0/shipments/{shipmentConfirmationId}/labels?PageType=PackageLabel_A4_2&LabelType=UNIQUE&PackageLabelsToPrint={boxId},{boxId2}",
+          "status": "runnable",
+          "note": "getLabels (v0). Open DownloadURL to see the labels."
+        }
+      ]
+    },
+    {
+      "id": "track-shipment",
+      "title": "3. Track the shipment",
+      "description": "Run track 2 first.",
+      "steps": [
+        {
+          "title": "List our plans",
+          "method": "GET",
+          "path": "/inbound/fba/2024-03-20/inboundPlans?status=ACTIVE&sortBy=LAST_UPDATED_TIME&sortOrder=DESC&pageSize=10",
+          "status": "runnable",
+          "note": "listInboundPlans."
+        },
+        {
+          "title": "Shipment status",
+          "method": "GET",
+          "path": "/inbound/fba/2024-03-20/inboundPlans/{inboundPlanId}/shipments/{shipmentId}",
+          "status": "runnable",
+          "note": "getShipment."
+        },
+        {
+          "title": "Items and quantities sent",
+          "method": "GET",
+          "path": "/inbound/fba/2024-03-20/inboundPlans/{inboundPlanId}/shipments/{shipmentId}/items",
+          "status": "runnable",
+          "note": "listShipmentItems. Has no received quantity."
+        },
+        {
+          "title": "Get box IDs",
+          "method": "GET",
+          "path": "/inbound/fba/2024-03-20/inboundPlans/{inboundPlanId}/shipments/{shipmentId}/boxes",
+          "status": "runnable",
+          "note": "listShipmentBoxes."
+        },
+        {
+          "title": "Give Amazon our tracking details",
+          "method": "PUT",
+          "path": "/inbound/fba/2024-03-20/inboundPlans/{inboundPlanId}/shipments/{shipmentId}/trackingDetails",
+          "status": "runnable",
+          "note": "updateShipmentTrackingDetails.",
+          "body": {
+            "trackingDetails": {
+              "ltlTrackingDetail": {
+                "billOfLadingNumber": "BOL-DEMO-001",
+                "freightBillNumber": [
+                  "PRO-DEMO-001"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "title": "Sandbox only: Amazon receives 138 and closes",
+          "method": "PUT",
+          "path": "/manage/inbound/shipments/{shipmentConfirmationId}/status",
+          "status": "runnable",
+          "note": "Not an Amazon call. Stands in for Amazon receiving the goods.",
+          "body": {
+            "status": "CLOSED",
+            "received": {
+              "DEMO-ACACIA-BOWL": 138
+            }
+          }
+        },
+        {
+          "title": "Quantities sent and received",
+          "method": "GET",
+          "path": "/fba/inbound/v0/shipments/{shipmentConfirmationId}/items?MarketplaceId={{MARKETPLACE_ID}}",
+          "status": "runnable",
+          "note": "getShipmentItemsByShipmentId (v0). 140 sent, 138 received: 2 missing."
+        }
+      ]
+    }
+  ]
+}

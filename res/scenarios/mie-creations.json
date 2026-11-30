@@ -1,0 +1,488 @@
+{
+  "id": "mie-creations",
+  "title": "MIE Creations: Hourly and Daily Amazon Sync",
+  "regions": [
+    "NA"
+  ],
+  "tagline": "The Amazon jobs from our Developer Guide (section 5.4), run on three demo products.",
+  "description": "Seeds Acacia Dough Bowl, Wooden Trivet Groove Lining and Pen Holder 2 Slot with demo codes, stock and two orders. All values are test data. Purchase orders, India warehouse and shipments are entered by our team in our software, so they are not Amazon calls.",
+  "seed": [
+    {
+      "api": "catalog",
+      "id": "B0MIEDEMO1",
+      "entity": {
+        "asin": "B0MIEDEMO1",
+        "summaries": [
+          {
+            "marketplaceId": "{{MARKETPLACE_ID}}",
+            "itemName": "Acacia Dough Bowl",
+            "brand": "MIE Creations (demo)"
+          }
+        ]
+      }
+    },
+    {
+      "api": "listings",
+      "id": "YOUR_SELLER_ID|DEMO-ACACIA-BOWL",
+      "entity": {
+        "sku": "DEMO-ACACIA-BOWL",
+        "sellerId": "YOUR_SELLER_ID",
+        "asin": "B0MIEDEMO1",
+        "productType": "PRODUCT",
+        "marketplaceId": "{{MARKETPLACE_ID}}",
+        "issues": [],
+        "attributes": {
+          "item_name": [
+            {
+              "value": "Acacia Dough Bowl",
+              "marketplace_id": "{{MARKETPLACE_ID}}"
+            }
+          ],
+          "purchasable_offer": [
+            {
+              "marketplace_id": "{{MARKETPLACE_ID}}",
+              "currency": "{{CURRENCY}}",
+              "our_price": [
+                {
+                  "schedule": [
+                    {
+                      "value_with_tax": 34.99
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fulfillment_availability": [
+            {
+              "fulfillment_channel_code": "AMAZON_NA",
+              "quantity": 0
+            }
+          ]
+        },
+        "createdDate": "2026-11-19T06:00:00Z",
+        "lastUpdatedDate": "2026-11-19T06:00:00Z"
+      }
+    },
+    {
+      "api": "inventory",
+      "id": "DEMO-ACACIA-BOWL",
+      "entity": {
+        "sellerSku": "DEMO-ACACIA-BOWL",
+        "fnSku": "X0MIEDEMO1",
+        "asin": "B0MIEDEMO1",
+        "productName": "Acacia Dough Bowl",
+        "condition": "NewItem",
+        "totalQuantity": 0,
+        "lastUpdatedTime": "2026-11-19T06:00:00Z",
+        "fulfillableQuantity": 0,
+        "inboundWorkingQuantity": 0,
+        "inboundShippedQuantity": 0,
+        "inboundReceivingQuantity": 0
+      }
+    },
+    {
+      "api": "catalog",
+      "id": "B0MIEDEMO2",
+      "entity": {
+        "asin": "B0MIEDEMO2",
+        "summaries": [
+          {
+            "marketplaceId": "{{MARKETPLACE_ID}}",
+            "itemName": "Wooden Trivet Groove Lining",
+            "brand": "MIE Creations (demo)"
+          }
+        ]
+      }
+    },
+    {
+      "api": "listings",
+      "id": "YOUR_SELLER_ID|DEMO-TRIVET",
+      "entity": {
+        "sku": "DEMO-TRIVET",
+        "sellerId": "YOUR_SELLER_ID",
+        "asin": "B0MIEDEMO2",
+        "productType": "PRODUCT",
+        "marketplaceId": "{{MARKETPLACE_ID}}",
+        "issues": [],
+        "attributes": {
+          "item_name": [
+            {
+              "value": "Wooden Trivet Groove Lining",
+              "marketplace_id": "{{MARKETPLACE_ID}}"
+            }
+          ],
+          "purchasable_offer": [
+            {
+              "marketplace_id": "{{MARKETPLACE_ID}}",
+              "currency": "{{CURRENCY}}",
+              "our_price": [
+                {
+                  "schedule": [
+                    {
+                      "value_with_tax": 18.99
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fulfillment_availability": [
+            {
+              "fulfillment_channel_code": "AMAZON_NA",
+              "quantity": 600
+            }
+          ]
+        },
+        "createdDate": "2026-11-19T06:00:00Z",
+        "lastUpdatedDate": "2026-11-19T06:00:00Z"
+      }
+    },
+    {
+      "api": "inventory",
+      "id": "DEMO-TRIVET",
+      "entity": {
+        "sellerSku": "DEMO-TRIVET",
+        "fnSku": "X0MIEDEMO2",
+        "asin": "B0MIEDEMO2",
+        "productName": "Wooden Trivet Groove Lining",
+        "condition": "NewItem",
+        "totalQuantity": 600,
+        "lastUpdatedTime": "2026-11-19T06:00:00Z",
+        "fulfillableQuantity": 600,
+        "inboundWorkingQuantity": 0,
+        "inboundShippedQuantity": 0,
+        "inboundReceivingQuantity": 0
+      }
+    },
+    {
+      "api": "catalog",
+      "id": "B0MIEDEMO3",
+      "entity": {
+        "asin": "B0MIEDEMO3",
+        "summaries": [
+          {
+            "marketplaceId": "{{MARKETPLACE_ID}}",
+            "itemName": "Pen Holder 2 Slot",
+            "brand": "MIE Creations (demo)"
+          }
+        ]
+      }
+    },
+    {
+      "api": "listings",
+      "id": "YOUR_SELLER_ID|DEMO-PEN-HOLDER",
+      "entity": {
+        "sku": "DEMO-PEN-HOLDER",
+        "sellerId": "YOUR_SELLER_ID",
+        "asin": "B0MIEDEMO3",
+        "productType": "PRODUCT",
+        "marketplaceId": "{{MARKETPLACE_ID}}",
+        "issues": [],
+        "attributes": {
+          "item_name": [
+            {
+              "value": "Pen Holder 2 Slot",
+              "marketplace_id": "{{MARKETPLACE_ID}}"
+            }
+          ],
+          "purchasable_offer": [
+            {
+              "marketplace_id": "{{MARKETPLACE_ID}}",
+              "currency": "{{CURRENCY}}",
+              "our_price": [
+                {
+                  "schedule": [
+                    {
+                      "value_with_tax": 14.99
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fulfillment_availability": [
+            {
+              "fulfillment_channel_code": "AMAZON_NA",
+              "quantity": 900
+            }
+          ]
+        },
+        "createdDate": "2026-11-19T06:00:00Z",
+        "lastUpdatedDate": "2026-11-19T06:00:00Z"
+      }
+    },
+    {
+      "api": "inventory",
+      "id": "DEMO-PEN-HOLDER",
+      "entity": {
+        "sellerSku": "DEMO-PEN-HOLDER",
+        "fnSku": "X0MIEDEMO3",
+        "asin": "B0MIEDEMO3",
+        "productName": "Pen Holder 2 Slot",
+        "condition": "NewItem",
+        "totalQuantity": 900,
+        "lastUpdatedTime": "2026-11-19T06:00:00Z",
+        "fulfillableQuantity": 900,
+        "inboundWorkingQuantity": 0,
+        "inboundShippedQuantity": 0,
+        "inboundReceivingQuantity": 0
+      }
+    },
+    {
+      "api": "orders",
+      "id": "111-9000001-0000001",
+      "entity": {
+        "orderId": "111-9000001-0000001",
+        "createdTime": "2026-11-17T10:00:00Z",
+        "lastUpdatedTime": "2026-11-17T10:00:00Z",
+        "salesChannel": {
+          "marketplaceId": "{{MARKETPLACE_ID}}",
+          "channelName": "AMAZON"
+        },
+        "fulfillment": {
+          "fulfillmentStatus": "SHIPPED",
+          "fulfilledBy": "AMAZON"
+        },
+        "orderItems": [
+          {
+            "orderItemId": "ITEM-0001",
+            "quantityOrdered": 2,
+            "product": {
+              "sellerSku": "DEMO-TRIVET",
+              "asin": "B0MIEDEMO2",
+              "title": "Wooden Trivet Groove Lining"
+            },
+            "fulfillment": {
+              "quantityFulfilled": 2,
+              "quantityUnfulfilled": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "api": "orders",
+      "id": "111-9000002-0000002",
+      "entity": {
+        "orderId": "111-9000002-0000002",
+        "createdTime": "2026-11-18T12:30:00Z",
+        "lastUpdatedTime": "2026-11-18T12:30:00Z",
+        "salesChannel": {
+          "marketplaceId": "{{MARKETPLACE_ID}}",
+          "channelName": "AMAZON"
+        },
+        "fulfillment": {
+          "fulfillmentStatus": "UNSHIPPED",
+          "fulfilledBy": "AMAZON"
+        },
+        "orderItems": [
+          {
+            "orderItemId": "ITEM-0002",
+            "quantityOrdered": 1,
+            "product": {
+              "sellerSku": "DEMO-PEN-HOLDER",
+              "asin": "B0MIEDEMO3",
+              "title": "Pen Holder 2 Slot"
+            },
+            "fulfillment": {
+              "quantityFulfilled": 0,
+              "quantityUnfulfilled": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "api": "productTypeDefinitions",
+      "id": "PRODUCT",
+      "entity": {
+        "productType": "PRODUCT",
+        "displayName": "Product"
+      }
+    }
+  ],
+  "tracks": [
+    {
+      "id": "1-catalog",
+      "title": "1. sync_catalog (daily 06:30)",
+      "description": "Match Amazon products to our product list.",
+      "steps": [
+        {
+          "title": "Find our products in the Amazon catalog",
+          "method": "GET",
+          "path": "/catalog/2022-04-01/items?identifiers=B0MIEDEMO1,B0MIEDEMO2,B0MIEDEMO3&identifiersType=ASIN&marketplaceIds={{MARKETPLACE_ID}}",
+          "status": "runnable",
+          "note": "searchCatalogItems. Fills product title in our database."
+        },
+        {
+          "title": "Read one listing",
+          "method": "GET",
+          "path": "/listings/2021-08-01/items/YOUR_SELLER_ID/DEMO-ACACIA-BOWL?marketplaceIds={{MARKETPLACE_ID}}&includedData=summaries,attributes,fulfillmentAvailability",
+          "status": "runnable",
+          "note": "getListingsItem. Fills ListingStatus."
+        }
+      ]
+    },
+    {
+      "id": "2-inventory",
+      "title": "2. sync_fba_inventory (hourly)",
+      "description": "How many units are at Amazon now.",
+      "steps": [
+        {
+          "title": "Read FBA stock for all products",
+          "method": "GET",
+          "path": "/fba/inventory/v1/summaries?granularityType=Marketplace&granularityId={{MARKETPLACE_ID}}&marketplaceIds={{MARKETPLACE_ID}}&details=true",
+          "status": "runnable",
+          "note": "getInventorySummaries. Saved as FbaInventorySnapshot. Acacia has 0, so it should raise OUT_OF_STOCK."
+        }
+      ]
+    },
+    {
+      "id": "3-orders",
+      "title": "3. sync_orders (hourly)",
+      "description": "Only orders changed since the last run.",
+      "steps": [
+        {
+          "title": "Orders changed since the last sync",
+          "method": "GET",
+          "path": "/orders/2026-01-01/orders?marketplaceIds={{MARKETPLACE_ID}}&lastUpdatedAfter=2026-11-01T00:00:00Z",
+          "status": "runnable",
+          "note": "searchOrders. Saved as AmazonOrder and AmazonOrderItem."
+        },
+        {
+          "title": "Read one order",
+          "method": "GET",
+          "path": "/orders/2026-01-01/orders/111-9000002-0000002?includedData=FULFILLMENT",
+          "status": "runnable",
+          "note": "getOrder. Shows the order status."
+        }
+      ]
+    },
+    {
+      "id": "4-reports",
+      "title": "4. daily_reports",
+      "description": "Ask, wait, download, save raw, parse. Three of the plan's daily reports.",
+      "steps": [
+        {
+          "title": "Ask for the inventory report",
+          "method": "POST",
+          "path": "/reports/2021-06-30/reports",
+          "status": "runnable",
+          "note": "createReport. Amazon replies with a reportId.",
+          "body": {
+            "reportType": "GET_FBA_MYI_UNSUPPRESSED_INVENTORY_DATA",
+            "marketplaceIds": [
+              "{{MARKETPLACE_ID}}"
+            ]
+          }
+        },
+        {
+          "title": "Ask for the restock report",
+          "method": "POST",
+          "path": "/reports/2021-06-30/reports",
+          "status": "runnable",
+          "note": "createReport. Amazon replies with a reportId.",
+          "body": {
+            "reportType": "GET_RESTOCK_INVENTORY_RECOMMENDATIONS_REPORT",
+            "marketplaceIds": [
+              "{{MARKETPLACE_ID}}"
+            ]
+          }
+        },
+        {
+          "title": "Ask for the stranded stock report",
+          "method": "POST",
+          "path": "/reports/2021-06-30/reports",
+          "status": "runnable",
+          "note": "createReport. Amazon replies with a reportId.",
+          "body": {
+            "reportType": "GET_STRANDED_INVENTORY_UI_DATA",
+            "marketplaceIds": [
+              "{{MARKETPLACE_ID}}"
+            ]
+          }
+        },
+        {
+          "title": "Check status and download (run in a terminal)",
+          "method": "GET",
+          "path": "/reports/2021-06-30/reports/{reportId}",
+          "status": "planned",
+          "note": "Use the reportId from a step above: getReport, then getReportDocument, then download. Listing several reports at once crashes in this sandbox."
+        }
+      ]
+    },
+    {
+      "id": "5-connection-sales",
+      "title": "5. check_connection and sync_sales",
+      "description": "Check the account and read sales.",
+      "steps": [
+        {
+          "title": "Check connection",
+          "method": "GET",
+          "path": "/sellers/v1/marketplaceParticipations",
+          "status": "runnable",
+          "note": "getMarketplaceParticipations."
+        },
+        {
+          "title": "November sales of Trivets",
+          "method": "GET",
+          "path": "/sales/v1/orderMetrics?marketplaceIds={{MARKETPLACE_ID}}&interval=2026-11-01T00:00:00Z--2026-12-01T00:00:00Z&granularity=Total&sku=DEMO-TRIVET",
+          "status": "runnable",
+          "note": "getOrderMetrics. Calculated from the sandbox orders."
+        }
+      ]
+    },
+    {
+      "id": "6-shipment",
+      "title": "6. Launch and track a shipment",
+      "description": "Start here. The steps after createInboundPlan need the new plan id, so run the whole flow with: python3 scripts/mie-demo.py",
+      "steps": [
+        {
+          "title": "Can Acacia bowls be sent?",
+          "method": "GET",
+          "path": "/fba/inbound/v1/eligibility/itemPreview?asin=B0MIEDEMO1&program=INBOUND&marketplaceIds={{MARKETPLACE_ID}}",
+          "status": "runnable",
+          "note": "getItemEligibilityPreview."
+        },
+        {
+          "title": "Create a plan for 140 Acacia bowls",
+          "method": "POST",
+          "path": "/inbound/fba/2024-03-20/inboundPlans",
+          "status": "runnable",
+          "note": "createInboundPlan. Returns inboundPlanId.",
+          "body": {
+            "name": "Acacia bowls demo",
+            "destinationMarketplaces": [
+              "{{MARKETPLACE_ID}}"
+            ],
+            "sourceAddress": {
+              "name": "MIE Creations Warehouse (demo)",
+              "addressLine1": "1 Demo Road",
+              "city": "Jodhpur",
+              "stateOrProvinceCode": "RJ",
+              "countryCode": "IN",
+              "postalCode": "342001",
+              "phoneNumber": "9999999999"
+            },
+            "items": [
+              {
+                "msku": "DEMO-ACACIA-BOWL",
+                "quantity": 140,
+                "labelOwner": "SELLER",
+                "prepOwner": "NONE"
+              }
+            ]
+          }
+        },
+        {
+          "title": "List our shipment plans",
+          "method": "GET",
+          "path": "/inbound/fba/2024-03-20/inboundPlans",
+          "status": "runnable",
+          "note": "listInboundPlans."
+        }
+      ]
+    }
+  ]
+}

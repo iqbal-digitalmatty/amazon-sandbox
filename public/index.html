@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Sandbox Data Generator</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/mie.css" />
+  </head>
+  <body>
+    <!-- Top Navigation -->
+    <header class="top-nav">
+      <div class="top-nav-inner">
+        <div class="top-nav-brand">
+          <img src="/sp-api-logo.png" alt="Amazon Selling Partner API" height="28" />
+        </div>
+      </div>
+    </header>
+
+    <!-- Tab Bar -->
+    <nav class="tab-bar" role="tablist" aria-label="Main navigation tabs">
+      <button class="tab active" role="tab" aria-selected="true" aria-controls="tab-panel-generator" id="tab-generator">
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+        </svg>
+        Test Data Generator
+      </button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="tab-panel-scenarios" id="tab-scenarios">
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <line x1="8" y1="6" x2="21" y2="6" />
+          <line x1="8" y1="12" x2="21" y2="12" />
+          <line x1="8" y1="18" x2="21" y2="18" />
+          <line x1="3" y1="6" x2="3.01" y2="6" />
+          <line x1="3" y1="12" x2="3.01" y2="12" />
+          <line x1="3" y1="18" x2="3.01" y2="18" />
+        </svg>
+        Guided Scenarios
+      </button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="tab-panel-products" id="tab-products">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+        Products
+      </button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="tab-panel-shipments" id="tab-shipments">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        Shipments
+      </button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="tab-panel-orders" id="tab-orders">
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <path d="M16 10a4 4 0 0 1-8 0" />
+        </svg>
+        Orders
+      </button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="tab-panel-catalog" id="tab-catalog">
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+          <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+          <line x1="12" y1="22.08" x2="12" y2="12" />
+        </svg>
+        Catalog
+      </button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="tab-panel-notifications" id="tab-notifications">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+          <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+        </svg>
+        Notifications
+      </button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="tab-panel-data-viewer" id="tab-data-viewer">
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <ellipse cx="12" cy="5" rx="9" ry="3" />
+          <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+          <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+        </svg>
+        Data Viewer
+      </button>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="layout-main">
+      <!-- Tab Panel: Test Data Generator -->
+      <div class="tab-panel active" id="tab-panel-generator" role="tabpanel" aria-labelledby="tab-generator">
+        <div class="content-wrapper">
+          <!-- Hero Section -->
+          <div class="hero-section">
+            <h2 class="hero-title">Generate Test Data</h2>
+            <div class="form-field">
+              <div class="textarea-wrapper">
+                <textarea
+                  id="prompt-input"
+                  class="form-textarea"
+                  placeholder="Describe the data you need and the AI agent will generate it for you. Be specific about quantities, attributes, and any constraints."
+                  rows="3"
+                ></textarea>
+                <button id="send" class="btn-send" title="Generate">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    style="transform: rotate(45deg)"
+                  >
+                    <line x1="22" y1="2" x2="11" y2="13" />
+                    <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button id="clear" class="btn btn-normal">Clear</button>
+            </div>
+          </div>
+
+          <!-- Response Section -->
+          <div class="container response-container" id="response-container" style="display: none">
+            <div class="container-header">
+              <div class="response-header-row">
+                <h2>Result</h2>
+                <span class="status-badge" id="status-badge">
+                  <span class="status-dot"></span>
+                  <span id="status-text">Processing</span>
+                </span>
+              </div>
+            </div>
+            <div class="container-body">
+              <div id="response-content" class="response-content"></div>
+            </div>
+          </div>
+
+          <!-- Loading Indicator -->
+          <div class="container loading-container" id="loading-container" style="display: none">
+            <div class="container-body loading-body">
+              <div class="spinner"></div>
+              <span class="loading-text">Generating data, this may take a moment...</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Panel: Guided Scenarios -->
+      <div class="tab-panel" id="tab-panel-scenarios" role="tabpanel" aria-labelledby="tab-scenarios">
+        <div class="content-wrapper">
+          <div class="scenarios-header">
+            <h2 class="hero-title">Guided Scenarios</h2>
+            <p class="header-description">
+              Pre-seeded, runnable SP-API journeys. Seed a scenario, then walk its steps against this sandbox with consistent test data.
+            </p>
+          </div>
+          <!-- Guided Scenarios -->
+          <div class="container" id="scenarios-container">
+            <div class="container-body" id="scenarios-body">
+              <div class="loading-body">
+                <div class="spinner"></div>
+                <span class="loading-text">Loading scenarios...</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Panel: Notifications -->
+      <div class="tab-panel" id="tab-panel-notifications" role="tabpanel" aria-labelledby="tab-notifications">
+        <div class="content-wrapper">
+          <div class="notifications-header">
+            <h2 class="hero-title">Notifications</h2>
+            <p class="header-description">Compose and send SP-API notification payloads to test how your integration handles incoming events.</p>
+          </div>
+          <div id="notifications-container">
+            <div class="container-body" id="notifications-body">
+              <!-- Notification Type Selector -->
+              <div class="order-form-section">
+                <div class="order-form-row">
+                  <div class="order-form-field">
+                    <label for="notification-type-select">Select Notification Type *</label>
+                    <select id="notification-type-select">
+                      <option value="">-- Select a notification type --</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Prefill Button -->
+              <div class="order-form-actions" id="prefill-actions" style="display: none; margin-bottom: var(--space-m);">
+                <button type="button" class="btn btn-normal" id="btn-prefill-notification">Prefill Sample Data</button>
+              </div>
+
+              <!-- Dynamic Form Container -->
+              <div id="notification-form-container"></div>
+
+              <!-- Action Buttons -->
+              <div class="order-form-actions">
+                <button type="button" class="btn btn-primary" id="btn-send-notification">Send Notification</button>
+              </div>
+
+              <!-- Status Message Area -->
+              <div id="notification-status" class="notification-status" style="display: none;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Panel: Products -->
+      <div class="tab-panel" id="tab-panel-products" role="tabpanel" aria-labelledby="tab-products">
+        <div class="orders-split-panel">
+          <div class="orders-list-panel">
+            <div class="orders-list-header">
+              <h2 class="orders-list-title">Products</h2>
+              <div class="mie-actions">
+                <button class="btn btn-normal mie-small" type="button" id="mie-products-catalog">Search catalog</button>
+                <button class="btn btn-normal mie-small" type="button" id="mie-products-refresh">Refresh</button>
+                <button class="btn btn-primary mie-small" type="button" id="mie-products-new">+ Add product</button>
+              </div>
+            </div>
+            <div class="orders-list-content" id="mie-products-list"></div>
+          </div>
+          <div class="orders-editor-panel" id="mie-products-detail"></div>
+        </div>
+      </div>
+
+      <!-- Tab Panel: Shipments -->
+      <div class="tab-panel" id="tab-panel-shipments" role="tabpanel" aria-labelledby="tab-shipments">
+        <div class="orders-split-panel">
+          <div class="orders-list-panel">
+            <div class="orders-list-header">
+              <h2 class="orders-list-title">Shipments</h2>
+              <div class="mie-actions">
+                <button class="btn btn-normal mie-small" type="button" id="mie-shipments-refresh">Refresh</button>
+                <button class="btn btn-primary mie-small" type="button" id="mie-shipments-new">+ New shipment</button>
+              </div>
+            </div>
+            <div class="orders-list-content" id="mie-shipments-list"></div>
+          </div>
+          <div class="orders-editor-panel" id="mie-shipments-detail"></div>
+        </div>
+      </div>
+
+      <!-- Tab Panel: Orders -->
+      <div class="tab-panel" id="tab-panel-orders" role="tabpanel" aria-labelledby="tab-orders">
+        <div class="orders-split-panel">
+          <!-- Left: Order List -->
+          <div class="orders-list-panel">
+            <div class="orders-list-header">
+              <h2 class="orders-list-title">Orders</h2>
+              <button class="btn btn-primary" id="btn-new-order" type="button" style="padding: 6px 14px; font-size: 13px">+ New Order</button>
+            </div>
+            <div id="orders-list-content" class="orders-list-content">
+              <p class="orders-empty-state">No orders exist yet.</p>
+            </div>
+          </div>
+          <!-- Right: Order Editor -->
+          <div class="orders-editor-panel" id="orders-editor-panel">
+            <div class="orders-editor-placeholder" id="orders-editor-placeholder">
+              <p class="orders-empty-state">Select an order or create a new one.</p>
+            </div>
+            <div id="orders-editor-form-container" style="display: none">
+              <div class="orders-editor-header">
+                <h2 class="orders-editor-title" id="editor-title">Create Order</h2>
+                <button class="btn btn-normal" id="btn-prefill" type="button" style="display: inline-flex">Prefill Sample Data</button>
+              </div>
+              <form id="order-editor-form" autocomplete="off" novalidate>
+                <!-- Order Details Section -->
+                <div class="order-form-section">
+                  <div class="order-form-section-title">Order Details</div>
+                  <div class="order-form-row">
+                    <div class="order-form-field">
+                      <label for="field-orderId">Order ID *</label>
+                      <input type="text" id="field-orderId" name="orderId" placeholder="123-1234567-1234567" />
+                      <span class="field-error" id="error-orderId"></span>
+                    </div>
+                  </div>
+                  <div class="order-form-row">
+                    <div class="order-form-field">
+                      <label for="field-createdTime">Created Time *</label>
+                      <input type="text" id="field-createdTime" name="createdTime" placeholder="ISO 8601 (e.g. 2026-01-15T10:30:00Z)" />
+                      <span class="field-error" id="error-createdTime"></span>
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-lastUpdatedTime">Last Updated Time *</label>
+                      <input type="text" id="field-lastUpdatedTime" name="lastUpdatedTime" placeholder="ISO 8601 (e.g. 2026-01-15T10:30:00Z)" />
+                      <span class="field-error" id="error-lastUpdatedTime"></span>
+                    </div>
+                  </div>
+                  <div class="order-form-row">
+                    <div class="order-form-field">
+                      <label for="field-channelName">Channel Name *</label>
+                      <select id="field-channelName" name="channelName">
+                        <option value="">-- Select --</option>
+                        <option value="AMAZON">AMAZON</option>
+                        <option value="NON_AMAZON">NON_AMAZON</option>
+                      </select>
+                      <span class="field-error" id="error-channelName"></span>
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-marketplaceId">Marketplace ID</label>
+                      <input type="text" id="field-marketplaceId" name="marketplaceId" placeholder="e.g. ATVPDKIKX0DER" />
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-marketplaceName">Marketplace Name</label>
+                      <input type="text" id="field-marketplaceName" name="marketplaceName" placeholder="e.g. Amazon.com" />
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Order Aliases Section -->
+                <div class="order-form-section">
+                  <div class="order-form-section-title">Order Aliases</div>
+                  <div id="order-aliases-container"></div>
+                  <button type="button" class="btn-add-item" id="btn-add-alias">+ Add Alias</button>
+                </div>
+
+                <!-- Associated Orders Section -->
+                <div class="order-form-section">
+                  <div class="order-form-section-title">Associated Orders</div>
+                  <div id="associated-orders-container"></div>
+                  <button type="button" class="btn-add-item" id="btn-add-associated-order">+ Add Associated Order</button>
+                </div>
+
+                <!-- Order Items Section -->
+                <div class="order-form-section">
+                  <div class="order-form-section-title">Order Items *</div>
+                  <div id="order-items-container"></div>
+                  <button type="button" class="btn-add-item" id="btn-add-item">+ Add Item</button>
+                  <span class="field-error" id="error-orderItems" style="display: block; margin-top: 4px"></span>
+                </div>
+
+                <!-- Fulfillment Section -->
+                <div class="order-form-section">
+                  <div class="order-form-section-title">Fulfillment</div>
+                  <div class="order-form-row">
+                    <div class="order-form-field">
+                      <label for="field-fulfillmentStatus">Fulfillment Status</label>
+                      <select id="field-fulfillmentStatus" name="fulfillmentStatus">
+                        <option value="">-- Select --</option>
+                        <option value="PENDING_AVAILABILITY">PENDING_AVAILABILITY</option>
+                        <option value="PENDING">PENDING</option>
+                        <option value="UNSHIPPED">UNSHIPPED</option>
+                        <option value="PARTIALLY_SHIPPED">PARTIALLY_SHIPPED</option>
+                        <option value="SHIPPED">SHIPPED</option>
+                        <option value="CANCELLED">CANCELLED</option>
+                        <option value="UNFULFILLABLE">UNFULFILLABLE</option>
+                      </select>
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-fulfilledBy">Fulfilled By</label>
+                      <select id="field-fulfilledBy" name="fulfilledBy">
+                        <option value="">-- Select --</option>
+                        <option value="AMAZON">AMAZON</option>
+                        <option value="MERCHANT">MERCHANT</option>
+                      </select>
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-fulfillmentServiceLevel">Service Level</label>
+                      <select id="field-fulfillmentServiceLevel" name="fulfillmentServiceLevel">
+                        <option value="">-- Select --</option>
+                        <option value="EXPEDITED">EXPEDITED</option>
+                        <option value="FREE_ECONOMY">FREE_ECONOMY</option>
+                        <option value="NEXT_DAY">NEXT_DAY</option>
+                        <option value="PRIORITY">PRIORITY</option>
+                        <option value="SAME_DAY">SAME_DAY</option>
+                        <option value="SECOND_DAY">SECOND_DAY</option>
+                        <option value="SCHEDULED">SCHEDULED</option>
+                        <option value="STANDARD">STANDARD</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="order-form-row">
+                    <div class="order-form-field">
+                      <label for="field-shipByEarliest">Ship By (Earliest)</label>
+                      <input type="text" id="field-shipByEarliest" name="shipByEarliest" placeholder="ISO 8601 (e.g. 2026-01-15T10:30:00Z)" />
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-shipByLatest">Ship By (Latest)</label>
+                      <input type="text" id="field-shipByLatest" name="shipByLatest" placeholder="ISO 8601 (e.g. 2026-01-16T10:30:00Z)" />
+                    </div>
+                  </div>
+                  <div class="order-form-row">
+                    <div class="order-form-field">
+                      <label for="field-deliverByEarliest">Deliver By (Earliest)</label>
+                      <input type="text" id="field-deliverByEarliest" name="deliverByEarliest" placeholder="ISO 8601 (e.g. 2026-01-17T10:30:00Z)" />
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-deliverByLatest">Deliver By (Latest)</label>
+                      <input type="text" id="field-deliverByLatest" name="deliverByLatest" placeholder="ISO 8601 (e.g. 2026-01-18T10:30:00Z)" />
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Buyer Section -->
+                <div class="order-form-section">
+                  <div class="order-form-section-title">Buyer</div>
+                  <div class="order-form-row">
+                    <div class="order-form-field">
+                      <label for="field-buyerName">Buyer Name</label>
+                      <input type="text" id="field-buyerName" name="buyerName" placeholder="e.g. John Doe" />
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-buyerEmail">Buyer Email</label>
+                      <input type="text" id="field-buyerEmail" name="buyerEmail" placeholder="e.g. john@example.com" />
+                    </div>
+                  </div>
+                  <div class="order-form-row">
+                    <div class="order-form-field">
+                      <label for="field-buyerCompanyName">Company Name</label>
+                      <input type="text" id="field-buyerCompanyName" name="buyerCompanyName" placeholder="Business or organization name" />
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-buyerPurchaseOrderNumber">Purchase Order Number</label>
+                      <input type="text" id="field-buyerPurchaseOrderNumber" name="buyerPurchaseOrderNumber" placeholder="PO number" />
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Recipient Section -->
+                <div class="order-form-section">
+                  <div class="order-form-section-title">Recipient</div>
+                  <div class="order-form-row">
+                    <div class="order-form-field">
+                      <label for="field-recipientName">Name</label>
+                      <input type="text" id="field-recipientName" name="recipientName" placeholder="Recipient name" />
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-recipientCompanyName">Company Name</label>
+                      <input type="text" id="field-recipientCompanyName" name="recipientCompanyName" placeholder="Business name" />
+                    </div>
+                  </div>
+                  <div class="order-form-row">
+                    <div class="order-form-field">
+                      <label for="field-addressLine1">Address Line 1</label>
+                      <input type="text" id="field-addressLine1" name="addressLine1" placeholder="Street address" />
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-addressLine2">Address Line 2</label>
+                      <input type="text" id="field-addressLine2" name="addressLine2" placeholder="Apt, suite, etc." />
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-addressLine3">Address Line 3</label>
+                      <input type="text" id="field-addressLine3" name="addressLine3" placeholder="Additional address info" />
+                    </div>
+                  </div>
+                  <div class="order-form-row">
+                    <div class="order-form-field">
+                      <label for="field-city">City</label>
+                      <input type="text" id="field-city" name="city" placeholder="City" />
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-districtOrCounty">District / County</label>
+                      <input type="text" id="field-districtOrCounty" name="districtOrCounty" placeholder="District or county" />
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-stateOrRegion">State / Region</label>
+                      <input type="text" id="field-stateOrRegion" name="stateOrRegion" placeholder="State or region" />
+                    </div>
+                  </div>
+                  <div class="order-form-row">
+                    <div class="order-form-field">
+                      <label for="field-municipality">Municipality</label>
+                      <input type="text" id="field-municipality" name="municipality" placeholder="Municipality" />
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-postalCode">Postal Code</label>
+                      <input type="text" id="field-postalCode" name="postalCode" placeholder="Postal code" />
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-countryCode">Country Code</label>
+                      <input type="text" id="field-countryCode" name="countryCode" placeholder="e.g. US" />
+                    </div>
+                  </div>
+                  <div class="order-form-row">
+                    <div class="order-form-field">
+                      <label for="field-phone">Phone</label>
+                      <input type="text" id="field-phone" name="phone" placeholder="Contact phone number" />
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-addressType">Address Type</label>
+                      <select id="field-addressType" name="addressType">
+                        <option value="">-- Select --</option>
+                        <option value="RESIDENTIAL">RESIDENTIAL</option>
+                        <option value="COMMERCIAL">COMMERCIAL</option>
+                        <option value="PICKUP_POINT">PICKUP_POINT</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="order-form-row">
+                    <div class="order-form-field">
+                      <label for="field-dropOffLocation">Drop-Off Location</label>
+                      <input type="text" id="field-dropOffLocation" name="dropOffLocation" placeholder="Drop-off location preference" />
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-addressInstruction">Address Instruction</label>
+                      <input type="text" id="field-addressInstruction" name="addressInstruction" placeholder="Landmark or navigation instructions" />
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Programs Section -->
+                <div class="order-form-section">
+                  <div class="order-form-section-title">Programs</div>
+                  <div class="order-form-field">
+                    <label for="field-programInput">Add programs (press Enter to add)</label>
+                    <div class="programs-input-wrapper">
+                      <input type="text" id="field-programInput" placeholder="Type program name and press Enter" />
+                    </div>
+                    <div class="programs-tags" id="programs-tags"></div>
+                  </div>
+                </div>
+
+                <!-- Proceeds Section -->
+                <div class="order-form-section">
+                  <div class="order-form-section-title">Proceeds</div>
+                  <div class="order-form-row">
+                    <div class="order-form-field">
+                      <label for="field-grandTotalAmount">Grand Total Amount</label>
+                      <input type="text" id="field-grandTotalAmount" name="grandTotalAmount" placeholder="e.g. 29.99" />
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-grandTotalCurrency">Currency Code</label>
+                      <input type="text" id="field-grandTotalCurrency" name="grandTotalCurrency" placeholder="e.g. USD" />
+                    </div>
+                  </div>
+                  <div id="proceeds-breakdowns-container"></div>
+                  <button type="button" class="btn-add-item" id="btn-add-proceeds-breakdown">+ Add Breakdown</button>
+                </div>
+
+                <!-- Payment Section -->
+                <div class="order-form-section">
+                  <div class="order-form-section-title">Payment</div>
+                  <div id="payment-executions-container"></div>
+                  <button type="button" class="btn-add-item" id="btn-add-payment-execution">+ Add Payment Execution</button>
+                </div>
+
+                <!-- Tax Section -->
+                <div class="order-form-section">
+                  <div class="order-form-section-title">Tax</div>
+                  <div class="order-form-row">
+                    <div class="order-form-field">
+                      <label for="field-buyerInvoicePreference">Buyer Invoice Preference</label>
+                      <select id="field-buyerInvoicePreference" name="buyerInvoicePreference">
+                        <option value="">-- Select --</option>
+                        <option value="INDIVIDUAL">INDIVIDUAL</option>
+                        <option value="BUSINESS">BUSINESS</option>
+                      </select>
+                    </div>
+                    <div class="order-form-field">
+                      <label for="field-invoiceStatus">Invoice Status</label>
+                      <select id="field-invoiceStatus" name="invoiceStatus">
+                        <option value="">-- Select --</option>
+                        <option value="NOT_REQUIRED">NOT_REQUIRED</option>
+                        <option value="NOT_FOUND">NOT_FOUND</option>
+                        <option value="PROCESSING">PROCESSING</option>
+                        <option value="ERRORED">ERRORED</option>
+                        <option value="ACCEPTED">ACCEPTED</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div id="tax-registrations-container"></div>
+                  <button type="button" class="btn-add-item" id="btn-add-tax-registration">+ Add Tax Registration</button>
+                </div>
+
+                <!-- Form Actions -->
+                <div class="order-form-actions">
+                  <button type="submit" class="btn btn-primary" id="btn-submit-order">Create Order</button>
+                  <span class="form-error-message" id="form-error-message"></span>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Panel: Catalog -->
+      <div class="tab-panel" id="tab-panel-catalog" role="tabpanel" aria-labelledby="tab-catalog">
+        <div class="content-wrapper">
+          <div class="notifications-header">
+            <h2 class="hero-title">Catalog</h2>
+            <p class="header-description">
+              Seed the sandbox catalog from the real Amazon catalog, so an offer-only listing can be attached to a genuine ASIN without drawing a
+              matching issue. Importing is a deliberate, separate step, so catalog matching itself never depends on a call to production.
+            </p>
+          </div>
+          <div id="catalog-container">
+            <div class="container-body" id="catalog-body">
+              <!-- Import from production -->
+              <div class="order-form-section">
+                <div class="order-form-section-title">Import ASINs from production</div>
+                <div class="order-form-row">
+                  <div class="order-form-field">
+                    <label for="catalog-import-asins">ASINs *</label>
+                    <textarea
+                      id="catalog-import-asins"
+                      rows="3"
+                      placeholder="B08N5WRWNW, B0CHX1W1XY — comma, space or newline separated (max 20)"
+                    ></textarea>
+                    <span class="field-error" id="error-catalog-asins"></span>
+                  </div>
+                </div>
+                <div class="order-form-row">
+                  <div class="order-form-field">
+                    <label for="catalog-import-marketplace">Marketplace ID *</label>
+                    <input type="text" id="catalog-import-marketplace" placeholder="e.g. A1PA6795UKMFR9 — must match the configured region" />
+                    <span class="field-error" id="error-catalog-marketplace"></span>
+                  </div>
+                  <div class="order-form-field">
+                    <label for="catalog-import-token">Access token *</label>
+                    <input type="password" id="catalog-import-token" placeholder="x-amz-access-token" autocomplete="off" spellcheck="false" />
+                    <span class="field-error" id="error-catalog-token"></span>
+                  </div>
+                </div>
+                <div class="order-form-actions">
+                  <button type="button" class="btn btn-primary" id="btn-import-catalog">Import ASINs</button>
+                </div>
+              </div>
+
+              <p class="catalog-hint">
+                Catalog matching is re-evaluated automatically after an import, and again every minute, so a listing tagged for an ASIN you import
+                clears without further action.
+              </p>
+
+              <div id="catalog-status" class="notification-status" style="display: none"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Panel: Data Viewer -->
+      <div class="tab-panel" id="tab-panel-data-viewer" role="tabpanel" aria-labelledby="tab-data-viewer">
+        <div class="content-wrapper">
+          <div class="data-viewer-header">
+            <h2 class="hero-title">Database Contents</h2>
+            <button class="btn btn-normal" id="clearDataBtn" title="Clear all database contents">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="3 6 5 6 21 6" />
+                <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+              </svg>
+              <span>Clear Data</span>
+            </button>
+          </div>
+          <div class="container" id="data-viewer-container">
+            <div class="data-viewer-body" id="data-viewer-content">
+              <p style="padding: var(--space-xl); color: var(--color-text-body-secondary); text-align: center">Loading database contents...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span>&copy; 2026, Amazon.com Services LLC.</span>
+    </footer>
+
+    <script src="/scenario-vars.js"></script>
+    <script src="/app.js"></script>
+    <script src="/mie.js"></script>
+  </body>
+</html>

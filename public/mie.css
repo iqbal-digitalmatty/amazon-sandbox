@@ -1,0 +1,23 @@
+.mie-actions { display: flex; gap: var(--space-s); flex-wrap: wrap; justify-content: flex-end; }
+.mie-small { padding: 4px 10px; font-size: 12px; }
+.mie-row { display: block; width: 100%; text-align: left; padding: var(--space-m) var(--space-l); border: 0; border-bottom: 1px solid var(--color-border-divider-default); background: none; font-family: var(--font-family-base); cursor: pointer; }
+.mie-row:hover, .mie-row.selected { background: var(--color-background-status-info); }
+.mie-row strong { display: block; font-size: 14px; }
+.mie-row span { font-size: 12px; color: var(--color-text-body-secondary); }
+.mie-search { margin: var(--space-s) var(--space-l); width: calc(100% - 2 * var(--space-l)); padding: 6px 10px; border: 1px solid var(--color-border-input-default); border-radius: var(--border-radius-input); }
+#mie-products-detail, #mie-shipments-detail { padding: var(--space-xl) var(--space-xxl); overflow-y: auto; }
+.mie-title { font-size: 20px; margin-bottom: var(--space-m); }
+.mie-table { width: 100%; border-collapse: collapse; font-size: 13px; margin-bottom: var(--space-m); }
+.mie-table th, .mie-table td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--color-border-divider-default); vertical-align: top; }
+.mie-table th { color: var(--color-text-body-secondary); font-weight: 700; }
+.mie-table input, .mie-table select { padding: 5px 8px; border: 1px solid var(--color-border-input-default); border-radius: var(--border-radius-input); width: 100%; }
+.mie-message { padding: var(--space-s) var(--space-m); border-radius: var(--border-radius-input); border: 1px solid; font-size: 13px; margin-bottom: var(--space-m); white-space: pre-line; }
+.mie-message.success { background: var(--color-background-status-success); border-color: var(--color-border-status-success); color: var(--color-text-status-success); }
+.mie-message.error { background: var(--color-background-status-error); border-color: var(--color-border-status-error); color: var(--color-text-status-error); }
+.mie-message.info { background: var(--color-background-status-info); border-color: var(--color-border-status-info); color: var(--color-text-status-info); }
+.mie-steps { display: flex; flex-wrap: wrap; gap: var(--space-xs); margin-bottom: var(--space-xl); list-style: none; }
+.mie-steps li { font-size: 12px; padding: 3px 10px; border-radius: 12px; border: 1px solid var(--color-border-divider-default); color: var(--color-text-body-secondary); }
+.mie-steps li.done { background: var(--color-background-status-success); color: var(--color-text-status-success); border-color: var(--color-border-status-success); }
+.mie-steps li.now { background: var(--color-background-button-primary-default); color: #fff; border-color: var(--color-background-button-primary-default); font-weight: 700; }
+.mie-hint { font-size: 12px; color: var(--color-text-body-secondary); margin-bottom: var(--space-m); }
+.mie-simulate { border: 1px dashed var(--color-border-input-default); border-radius: var(--border-radius-input); padding: var(--space-m); }
