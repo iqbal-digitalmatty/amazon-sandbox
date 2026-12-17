@@ -259,3 +259,30 @@ With `LOCAL_PRODUCT_RULES=true` (set in `.env`), `getDefinitionsProductType`, `s
 ## Products and Shipments screens
 
 The **Products** and **Shipments** tabs (`public/mie.js`, `public/mie.css`) are forms and lists over the same SP-API endpoints, for the US marketplace and seller `YOUR_SELLER_ID`.
+
+## Local bug-hunting workflow
+
+Run the automated test suite and type check before investigating a behavior change:
+
+```bash
+npm run test:run
+npm run type-check
+```
+
+### Start and inspect the server
+
+Start the sandbox with `npm run dev`; it listens on `http://localhost:9001` by default.
+Use `GET /data` to inspect records currently held by the local database while reproducing
+an issue.
+
+### Reproduce with scenario data
+
+Use `GET /scenarios` to find a guided scenario, then seed its fixtures with
+`POST /scenarios/:scenarioId/seed`. `DELETE /data` clears the in-memory database
+when you need a clean reproduction.
+
+### Separate local API failures from AI failures
+
+SP-API sandbox handlers run locally. AWS Bedrock credentials are only needed when
+testing the AI Data Generator through `POST /chat`; a failure in that endpoint can
+therefore be investigated separately from local SP-API handler behavior.
